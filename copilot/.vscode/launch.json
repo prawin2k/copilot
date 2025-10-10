@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "compounds": [
+        {
+            "name": "Run all",
+            "configurations": [
+                "Run Api",
+                "Run Aspire"
+            ]
+        }
+    ],
+    "configurations": [
+        {
+            "name": "Run Api",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}\\src\\CopilotAspireApp.Api\\CopilotAspireApp.Api.csproj"
+        },
+        {
+            "name": "Run Aspire",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}\\src\\CopilotAspireApp.Orchestration\\CopilotAspireApp.Orchestration.csproj"
+        }
+    ]
+}
